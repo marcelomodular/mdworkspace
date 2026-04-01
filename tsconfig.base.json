@@ -1,0 +1,24 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "lib": ["ES2022", "DOM", "DOM.Iterable"],
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "resolveJsonModule": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "isolatedModules": true,
+    "jsx": "preserve",
+    "baseUrl": ".",
+    "paths": {
+      "@workspace-md/db": ["packages/db/src/index.ts"],
+      "@workspace-md/db/*": ["packages/db/src/*"],
+      "@workspace-md/markdown-core": ["packages/markdown-core/src/index.ts"],
+      "@workspace-md/markdown-core/*": ["packages/markdown-core/src/*"],
+      "@workspace-md/shared": ["packages/shared/src/index.ts"],
+      "@workspace-md/shared/*": ["packages/shared/src/*"]
+    }
+  }
+}

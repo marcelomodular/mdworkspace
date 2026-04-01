@@ -1,0 +1,15 @@
+{
+  "name": "@workspace-md/markdown-core",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@workspace-md/shared": "workspace:*",
+    "gray-matter": "^4.0.3"
+  },
+  "devDependencies": {
+    "typescript": "^5.8.2"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "workspace-md",
+  "private": true,
+  "packageManager": "pnpm@10.4.1",
+  "scripts": {
+    "dev": "pnpm --filter @workspace-md/web dev",
+    "typecheck": "pnpm -r typecheck",
+    "db:up": "docker compose -f infra/docker/docker-compose.yml up -d",
+    "db:down": "docker compose -f infra/docker/docker-compose.yml down",
+    "db:generate": "pnpm --filter @workspace-md/db db:generate",
+    "db:migrate": "pnpm --filter @workspace-md/db db:migrate",
+    "db:push": "pnpm --filter @workspace-md/db db:push"
+  }
+}
